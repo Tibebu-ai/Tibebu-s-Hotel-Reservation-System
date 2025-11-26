@@ -1,0 +1,11 @@
+.git 
+.gitignore 
+README.md 
+Dockerfile 
+.dockerignore 
+target/ 
+build/ 
+*.log 
+.settings/ 
+.classpath 
+.project 
